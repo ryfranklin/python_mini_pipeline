@@ -1,0 +1,45 @@
+version: "3.8"
+
+services:
+  # Main development service
+  dev:
+    build: .
+    volumes:
+      - .:/app
+      - /app/.venv # Exclude virtual environment from volume
+    working_dir: /app
+    command: bash
+    stdin_open: true
+    tty: true
+
+  # CI/CD pipeline service
+  ci:
+    build: .
+    volumes:
+      - .:/app
+    working_dir: /app
+    command: make docker-ci
+
+  # Linting service
+  lint:
+    build: .
+    volumes:
+      - .:/app
+    working_dir: /app
+    command: make docker-lint
+
+  # Testing service
+  test:
+    build: .
+    volumes:
+      - .:/app
+    working_dir: /app
+    command: make docker-test
+
+  # Formatting service
+  format:
+    build: .
+    volumes:
+      - .:/app
+    working_dir: /app
+    command: make docker-format

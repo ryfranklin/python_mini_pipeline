@@ -1,0 +1,123 @@
+# ---------------------------
+# 🐍 Python
+# ---------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+.cache/
+
+# Type checker / static analysis
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+ruff_cache/
+__pypackages__/
+
+# Jupyter / notebooks
+.ipynb_checkpoints
+*.ipynb
+*.nbconvert.ipynb
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS and system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---------------------------
+# 🧪 Project Specific
+# ---------------------------
+# Local configs or secrets
+.env
+.env.*
+*.env
+
+# Ignore generated UML or diagram files
+*.puml
+*.uml
+*.svg
+*.png
+
+# ---------------------------
+# 📦 Build / packaging tools
+# ---------------------------
+*.whl
+pip-wheel-metadata/
+*.spec
+
+# ---------------------------
+# 🚀 PyInstaller
+# ---------------------------
+*.manifest
+*.spec
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ---------------------------
+# 🧱 Misc
+# ---------------------------
+# Temporary dev folders
+scratch/
+tmp/
+temp/
+notes/
